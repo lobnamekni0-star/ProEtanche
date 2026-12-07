@@ -130,3 +130,44 @@
         gap: 30px;
     }
 }   
+.pourquoi{
+    background-color:#f5a90f;
+   padding: 20px ;
+    
+   
+}
+.pourquoi h6 {
+    margin:20px 20px;
+    font-size:20px;
+    font-weight:bold;
+    color:#093266;
+
+}
+.pourquoi h1 {
+    font-size: 50px;
+    margin:10px 450px 20px 450px;
+    text-align:center;
+    color:#03162e;
+    
+}
+.pourquoi p {
+    font-size: 20px;
+    margin:20px ;
+    text-align:center;
+    color:#846422;
+    }
+.cardpour{
+    
+}
+.card-con {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 60px;
+    padding: 30px;
+    .card text {
+        font-size: 10px;
+
+    }
+
+}

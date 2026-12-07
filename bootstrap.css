@@ -1,0 +1,132 @@
+
+
+/* LOGO + TITRE */
+.navbar-brand {
+    
+    font-size: 25px;
+    font-weight: bold;
+    color: #093266;
+}
+
+
+/* LINKS */
+.navbar-nav {
+    gap: 25px;
+  margin-top: 50px;
+
+}
+
+/* ACTION */
+.nav-action {
+    margin-left: 15px;
+    margin-top: -50px;
+    font-weight: bold;
+    
+}
+
+/* MOBILE */
+@media (max-width: 991px) {
+
+    .navbar-nav {
+        margin-top: 15px;
+        gap: 5px;
+    }
+
+    .nav-action {
+        margin: 10px 0;
+    }
+
+}
+.jumbotron-text {
+    background-color: #103968;
+    color: white;
+    padding: 40px 30px;
+    text-align: center;
+}
+
+.jumbotron-text h1 {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 35px;
+}
+
+.jumbotron-text p {
+    font-size: 20px;
+    font-weight: bold;
+    color: #a2b3c8;
+    margin: 35px;
+    padding: 30px;
+    text-align: center;
+   
+}
+
+
+.jumbotron-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+.garanti{
+   position: absolute;
+    width: 180px;
+    height: auto;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+}
+.confiance{
+    background-color:#a2b3c8;
+    padding: 20px 80px;
+    
+    
+}
+.confiance img {
+    margin-left: 100px;
+   
+}
+.services h6 {
+    margin:20px 60px;
+    font-size:20px;
+    font-weight:bold;
+    color:#093266;
+
+}
+.services h1 {
+    font-size: 50px;
+    margin:10px 450px 20px 450px;
+    text-align:center;
+    color:#03162e;
+    
+}
+.services p {
+    
+    margin:20px ;
+    text-align:center;
+    color:#a2b3c8;
+    }
+    .card{
+        background-color:#1d477d;
+        margin: 20px;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 4);
+        
+    }
+    .card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 60px;
+    padding: 30px;
+
+}
+
+
+
+@media (max-width: 768px) {
+    .card-container {
+        gap: 30px;
+    }
+}   

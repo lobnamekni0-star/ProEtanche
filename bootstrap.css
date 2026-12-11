@@ -302,5 +302,45 @@ font-size: 20px;
     font-weight: bold;
     line-height: 1.7;
 }
+.Realisation h6 {
+    margin:20px 20px;
+    font-size:20px;
+    font-weight:bold;
+    color:#093266;
+}
+.avantapres{
+    background-color:#093266;
+    border-radius: 20px;
+    margin: 20px;
+    padding: 25px;
+    display: flex ;
+    gap: 30px;
+    font-size: 20px;
+    
+    justify-content: space-around;
+    align-items: center;
+    
+    
 
+    }
+    .description{
+        text-align: center;
+        width: 250px;
+    }
+    .description h5{
+        color: #f5a90f ;
+    }
+    .description p{
+        color: #ffff;
+    }
+    .description a{
+        color: #ffff;
+text-decoration: none;
 
+    }
+.avant  { 
+    border-radius: 20px;
+    width: 250px;
+    height: 200px;
+
+}
